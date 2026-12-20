@@ -1,0 +1,134 @@
+[
+ {
+  "id": "HesTheogony",
+  "lang": "el",
+  "en": "Theogony",
+  "native": "Θεογονία",
+  "section": "theogony-grc",
+  "verses": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   121,
+   22
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Theogony",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Theogony",
+  "chapterLabels": [
+   "1–100",
+   "101–200",
+   "201–300",
+   "301–400",
+   "401–500",
+   "501–600",
+   "601–700",
+   "701–800",
+   "801–900",
+   "901–1000",
+   "1001–1022"
+  ],
+  "unitTitles": [
+   "1–100",
+   "101–200",
+   "201–300",
+   "301–400",
+   "401–500",
+   "501–600",
+   "601–700",
+   "701–800",
+   "801–900",
+   "901–1000",
+   "1001–1022"
+  ],
+  "readAs": "Read as epic hexameter verse (the language of Homer); words are looked up under Homeric Greek (el-hom)."
+ },
+ {
+  "id": "HesWorksAndDays",
+  "lang": "el",
+  "en": "Works and Days",
+  "native": "Ἔργα καὶ Ἡμέραι",
+  "section": "works-and-days-grc",
+  "verses": [
+   100,
+   104,
+   100,
+   99,
+   100,
+   100,
+   100,
+   100,
+   28
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Works and Days",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Works and Days",
+  "chapterLabels": [
+   "1–100",
+   "101–200",
+   "201–300",
+   "301–400",
+   "401–500",
+   "501–600",
+   "601–700",
+   "701–800",
+   "801–828"
+  ],
+  "unitTitles": [
+   "1–100",
+   "101–200",
+   "201–300",
+   "301–400",
+   "401–500",
+   "501–600",
+   "601–700",
+   "701–800",
+   "801–828"
+  ],
+  "readAs": "Read as epic hexameter verse (the language of Homer); words are looked up under Homeric Greek (el-hom)."
+ },
+ {
+  "id": "HesShieldOfHeracles",
+  "lang": "el",
+  "en": "Shield of Heracles",
+  "native": "Ἀσπὶς Ἡρακλέους",
+  "section": "shield-of-heracles-grc",
+  "verses": [
+   100,
+   100,
+   99,
+   100,
+   80
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Shield of Heracles",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Shield of Heracles",
+  "chapterLabels": [
+   "1–100",
+   "101–200",
+   "201–300",
+   "301–400",
+   "401–480"
+  ],
+  "unitTitles": [
+   "1–100",
+   "101–200",
+   "201–300",
+   "301–400",
+   "401–480"
+  ],
+  "readAs": "Read as epic hexameter verse (the language of Homer); words are looked up under Homeric Greek (el-hom)."
+ }
+]

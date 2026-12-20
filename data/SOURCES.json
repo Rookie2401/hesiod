@@ -1,0 +1,226 @@
+{
+ "schema": "author-edition-sources@2",
+ "lane": "hesiod",
+ "readerId": "hesiod",
+ "author": "Hesiod",
+ "licence": {
+  "name": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+  "short": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shareAlike": true,
+  "notice": "The Greek transcription is shared by the Perseus Digital Library (canonical-greekLit) under CC BY-SA 4.0; this reader’s text files are shared under the same licence. Changes: the transcription’s TEI XML was cut into the edition’s numbered lines for this reader, with the editor’s deletions, supplements and gaps shown as [ ], ⟨ ⟩ and ⟨…⟩. No word of the transcription was changed in any work of this reader. These changes are not endorsed by the distributor.",
+  "file": "data/LICENSE.md",
+  "sha256": "074f1e7416243601643625b0681325d06bf186650edf594f69dc75cd8e188fb6",
+  "attribution": {
+   "text": "Perseus Digital Library, Tufts University",
+   "href": "https://www.perseus.tufts.edu/"
+  }
+ },
+ "input": "Each work’s units (lines, with the line numbers the transcription gives them) are taken from the transcription’s TEI XML file named under the work, whose SHA-256 is given, and compared word for word with a second copy of the same transcription prepared separately; where the transcription misreads the printed edition and two independent readings of the printed page agree, the printed reading is restored and marked (printCorrections).",
+ "marks": {
+  "[ ]": "words the editor deletes (shown, not removed)",
+  "⟨ ⟩": "words the editor supplies",
+  "⟨…⟩": "a gap (lacuna) the edition marks",
+  "sic": "the witness reading kept as printed",
+  "corr": "a correction printed by the edition",
+  "print-correction": "a reading corrected from the printed edition, where the transcription misread it (dashed underline; witness and print readings, edition and page under the unit below)",
+  "foreign": "words the edition prints in another language (an excerpt heading, a Latin citation, an editor’s Latin)",
+  "speaker-label": "a speaker’s name printed in the running text (not a word of the text)",
+  "verse-line": "verse quoted inside prose"
+ },
+ "works": [
+  {
+   "workId": "theogony-grc",
+   "title": "Theogony",
+   "native": "Θεογονία",
+   "dialect": "epic hexameter verse (the language of Homer)",
+   "kind": "verse",
+   "scheme": [
+    "line"
+   ],
+   "schemes": [
+    "line",
+    ""
+   ],
+   "grouping": "pages of 100 lines (fixed ranges of the line number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "Hugh G. Evelyn-White",
+   "witnessLabels": 0,
+   "provenance": "TEI XML from the Perseus Digital Library / OpenGreekAndLatin `canonical-greekLit` GitHub repository (CTS urn:cts:greekLit:tlg0020.tlg001.perseus-grc2), which digitises the Greek text of Hesiod's Θεογονία as edited by Hugh G. Evelyn-White for the Loeb Classical Library (1914).",
+   "licenseClaim": "The Greek critical text is in the public domain. The digital transcription is distributed by the Perseus Digital Library / OpenGreekAndLatin Project (`canonical-greekLit`) under the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0).",
+   "ctsUrn": "urn:cts:greekLit:tlg0020.tlg001.perseus-grc2",
+   "bookIds": [
+    "HesTheogony"
+   ],
+   "titleSource": "the catalogue record",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "Hugh G. Evelyn-White, editor. Loeb Classical Library. 1914.",
+   "editionCatalogue": "Evelyn-White 1914 (Loeb Classical Library)",
+   "editionHeader": "Hesiod Hesiod, the Homeric Hymns and Homerica Hugh G. Evelyn-White London William Heinemann Ltd. New York The Macmillan Co. 1914 Loeb Classical Library Internet Archive",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0020.tlg001.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0020.tlg001.perseus-grc2.xml",
+     "sha256": "38e9b3a974b412d2f8a5f899bb744693f83d0e4beefa4247eac044c2ff758baf"
+    }
+   ],
+   "source": {
+    "units": 1043,
+    "unitsSha256": "60e44f44a314fee7d29996ec806efa63a81b5f580c425125ccf67724d0a73a0f",
+    "counts": {
+     "units": 1043,
+     "tokens": 7040,
+     "repeatedCitations": 0,
+     "uncited": 1,
+     "lines": 1042,
+     "labels": 0,
+     "marks": {
+      "del": 12,
+      "add": 19,
+      "gap": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "works-and-days-grc",
+   "title": "Works and Days",
+   "native": "Ἔργα καὶ Ἡμέραι",
+   "dialect": "epic hexameter verse (the language of Homer)",
+   "kind": "verse",
+   "scheme": [
+    "line"
+   ],
+   "schemes": [
+    "line"
+   ],
+   "grouping": "pages of 100 lines (fixed ranges of the line number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "Hugh G. Evelyn-White",
+   "witnessLabels": 0,
+   "provenance": "TEI XML from the Perseus Digital Library / OpenGreekAndLatin `canonical-greekLit` GitHub repository (CTS urn:cts:greekLit:tlg0020.tlg002.perseus-grc2), which digitises the Greek text of Hesiod's Ἔργα καὶ Ἡμέραι as edited by Hugh G. Evelyn-White for the Loeb Classical Library (1914).",
+   "licenseClaim": "The Greek critical text is in the public domain. The digital transcription is distributed by the Perseus Digital Library / OpenGreekAndLatin Project (`canonical-greekLit`) under the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0).",
+   "ctsUrn": "urn:cts:greekLit:tlg0020.tlg002.perseus-grc2",
+   "bookIds": [
+    "HesWorksAndDays"
+   ],
+   "titleSource": "the catalogue record",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "Hugh G. Evelyn-White, editor. Loeb Classical Library. 1914.",
+   "editionCatalogue": "Evelyn-White 1914 (Loeb Classical Library)",
+   "editionHeader": "Hesiod Hesiod, the Homeric Hymns and Homerica Hugh G. Evelyn-White London William Heinemann Ltd. New York The Macmillan Co. 1914 Loeb Classical Library Internet Archive",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0020.tlg002.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0020.tlg002.perseus-grc2.xml",
+     "sha256": "c4dbbdc589215e72ae1b6e5ed481c38e2aa396999cb993b9960d3a3c2f189672"
+    }
+   ],
+   "source": {
+    "units": 831,
+    "unitsSha256": "c00bc553a2fdf337cd45ec6e7f8dc0721075dbe8516a970b3faf73a154c205d1",
+    "counts": {
+     "units": 831,
+     "tokens": 5860,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 831,
+     "labels": 0,
+     "marks": {
+      "del": 14
+     }
+    }
+   }
+  },
+  {
+   "workId": "shield-of-heracles-grc",
+   "title": "Shield of Heracles",
+   "native": "Ἀσπὶς Ἡρακλέους",
+   "dialect": "epic hexameter verse (the language of Homer)",
+   "kind": "verse",
+   "scheme": [
+    "line"
+   ],
+   "schemes": [
+    "line"
+   ],
+   "grouping": "pages of 100 lines (fixed ranges of the line number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "Hugh G. Evelyn-White",
+   "witnessLabels": 0,
+   "attributionNote": "Transmitted under Hesiod’s name with the Theogony and Works and Days. Modern scholarship: Pseudo-Hesiodic by ancient and modern consensus",
+   "provenance": "TEI XML from the Perseus Digital Library / OpenGreekAndLatin `canonical-greekLit` GitHub repository (CTS urn:cts:greekLit:tlg0020.tlg003.perseus-grc2), which digitises the Greek text of the poem attributed to Hesiod, Ἀσπὶς Ἡρακλέους, as edited by Hugh G. Evelyn-White for the Loeb Classical Library (1914).",
+   "licenseClaim": "The Greek critical text is in the public domain. The digital transcription is distributed by the Perseus Digital Library / OpenGreekAndLatin Project (`canonical-greekLit`) under the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0).",
+   "ctsUrn": "urn:cts:greekLit:tlg0020.tlg003.perseus-grc2",
+   "bookIds": [
+    "HesShieldOfHeracles"
+   ],
+   "titleSource": "the catalogue record",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "Hugh G. Evelyn-White, editor. Loeb Classical Library. 1914.",
+   "editionCatalogue": "Evelyn-White 1914 (Loeb Classical Library)",
+   "editionHeader": "Hesiod Hesiod, the Homeric Hymns and Homerica Hugh G. Evelyn-White London William Heinemann Ltd. New York The Macmillan Co. 1914 Loeb Classical Library Internet Archive",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0020.tlg003.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0020.tlg003.perseus-grc2.xml",
+     "sha256": "73e7b06bc41b8ad1705b20af5a5d41067652568554fc143a43aa5705f5a53c11"
+    }
+   ],
+   "source": {
+    "units": 479,
+    "unitsSha256": "8674034ff87a64727b72c9242b98eb69badfdfaa93ecc795c4c4460702adeca7",
+    "counts": {
+     "units": 479,
+     "tokens": 3298,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 479,
+     "labels": 0,
+     "marks": {
+      "del": 6
+     }
+    }
+   }
+  }
+ ],
+ "excluded": [],
+ "totals": {
+  "works": 3,
+  "books": 3,
+  "chapters": 25,
+  "units": 2353,
+  "characters": 101489
+ },
+ "limits": "This reader adds no translation, commentary or apparatus. Line numbers are the transcription’s own: some numbers are skipped (Works and Days has no line 310, the Shield of Heracles no line 298) and some lines carry a letter (929a); no line of the transcription is left out where a number is skipped. Nothing here has been reviewed by a specialist. Rights, as this project’s record states them: each printed edition is treated as in the public domain in the United States because it was first published before 1931, and as out of copyright where protection runs for the editor’s life and 70 years (the latest editor died in 1924). The digital transcription is shared under CC BY-SA 4.0. This is the project’s own evidence, not legal advice, and no lawyer has reviewed it. Each work’s upstream repository, file name, CTS URN and file checksum are in the full source record; the upstream commit is not recorded for any work."
+}
