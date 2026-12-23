@@ -16,12 +16,12 @@
  * with other apps on github.io. */
 'use strict';
 
-var BUILD_ID = 'dee6db9e7f8a';
+var BUILD_ID = '58fa48c85488';
 var DATA_ID = 'b9dc7654fc7b';
 var PRECACHE = [
   "./",
+  "./assets/index-BQkoodoy.js",
   "./assets/index-Dxv9bYD9.css",
-  "./assets/index-MSlfffYg.js",
   "./config.json",
   "./fonts/EB-Garamond-OFL.txt",
   "./fonts/FONTS.md",
