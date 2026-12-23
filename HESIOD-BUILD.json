@@ -1,14 +1,14 @@
 {
  "readerSource": {
   "repository": "Rookie2401/go-v0",
-  "commit": "0e03309cc41aa72bffa0f4d5ac32e0563d0e8cae",
+  "commit": "e2f5d1e46da90d4775e622fec11bf1c28b92d592",
   "path": "packages/hesiod",
-  "branch": "golexicon/hesiod-pilot (local)",
+  "branch": "golexicon/aeschylus-sophocles (local)",
   "spec": "orthotext/readers/specs/hesiod.json"
  },
  "readerId": "hesiod",
  "build": {
-  "id": "58fa48c85488",
+  "id": "41fe9eb76664",
   "dataId": "b9dc7654fc7b",
   "command": "vite build -c packages/hesiod/vite.config.ts --mode standalone",
   "base": "./",
@@ -72,8 +72,8 @@
  },
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "README.md": "dfb78e58b9829da966191bea3fe539bb2666ef9f842b1efc353640d5a7e1099f",
-  "assets/index-BQkoodoy.js": "a6e61ba967f31e236ecf918449ff0b7b4fe43acae6c044f9bd0b89b2696803b4",
+  "README.md": "98957c16229f73bd751c177a73500a379f69304d1d843e96d82837e2233f3c2a",
+  "assets/index-BCcyab3J.js": "baabe4dd7e904e536ad893a2e28587a362086052dc96ea695087a1bee25c7d3e",
   "assets/index-Dxv9bYD9.css": "eba92da50938418a216290fcf827111938ecd12049f2f5b5f41ca5024a862b6d",
   "config.json": "12e3ea610e89befb344707958ecd8a63edcc471783a19f0edbc1164e18e6e1fc",
   "data/LICENSE.md": "074f1e7416243601643625b0681325d06bf186650edf594f69dc75cd8e188fb6",
@@ -101,9 +101,9 @@
   "icons/icon-512.png": "2eacc1635b983fae28bb6d1fd88406e26879b8f6446d0f47e875439f777fb988",
   "icons/icon-maskable-512.png": "2eacc1635b983fae28bb6d1fd88406e26879b8f6446d0f47e875439f777fb988",
   "icons/icon.svg": "2dca91ce7baeda3afd1120b7dd006bf942f5bc528298db0c895c270240f316c6",
-  "index.html": "b9f71dd314bed69ef2cc86b1da057e5ca32a73d2d2a7381bd5a11233cc4b4a32",
+  "index.html": "2276212665e6b01aaefcf296db8f037b16dd770c9511206a460970214aa6542a",
   "manifest.webmanifest": "9d799b35a54ffe88130f75d514d2fe5de4d033ce897b6443e00bb1b79e52d851",
   "provenance/NOTICE.md": "c2b213e6a7282a73a24d034224cebe9d6ae255800293f392e2c778e64e9ce221",
-  "sw.js": "268b9570de4d04b8b2fef16d179e57035e93c8e45add8e6bee179340ea6f0447"
+  "sw.js": "70b59a7b8b2e603d5f3d24ac220bb591e05c62d8f501590b5e37dcf5bfc8d097"
  }
 }
